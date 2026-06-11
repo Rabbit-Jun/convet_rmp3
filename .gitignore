@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# uv / 가상환경 (절대 커밋하지 말 것: 플랫폼 전용 바이너리가 들어있음)
+.venv/
+
+# 변환 결과물 (원하면 아래 줄을 지워서 함께 커밋해도 됨)
+*.mp3
+
+# OS / 에디터
+.DS_Store
+.idea/
+.vscode/
